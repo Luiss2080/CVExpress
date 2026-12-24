@@ -14,7 +14,8 @@
     <a href="#-características">Características</a> ·
     <a href="#️-arquitectura">Arquitectura</a> ·
     <a href="#-pruebas">Pruebas</a> ·
-    <a href="#-lo-que-todavía-no-existe">Limitaciones</a>
+    <a href="#-lo-que-todavía-no-existe">Limitaciones</a> ·
+    <a href="#-contribuir">Contribuir</a>
   </p>
 </div>
 
@@ -32,11 +33,25 @@
 
 Todos los datos son ficticios. Pulsa una imagen para verla en grande.
 
-| | |
-|:---:|:---:|
-| <a href="docs/screenshots/educacion-habilidades.png"><img src="docs/screenshots/educacion-habilidades.png" alt="Pestaña Educación y Más con una titulación y cuatro habilidades junto al CV clásico" width="420" /></a><br /><sub>Educación y habilidades, con la plantilla Clásico</sub> | <a href="docs/screenshots/elegir-plantilla.png"><img src="docs/screenshots/elegir-plantilla.png" alt="Ventana Configuración Avanzada con las plantillas Clásico y Moderno" width="420" /></a><br /><sub>Selector de plantilla y exportación a JSON</sub> |
-| <a href="docs/screenshots/plantilla-moderna.png"><img src="docs/screenshots/plantilla-moderna.png" alt="Pestaña Diseño y CV con barra lateral azul" width="420" /></a><br /><sub>Plantilla Moderno y pestaña Diseño</sub> | <a href="docs/screenshots/modo-oscuro.png"><img src="docs/screenshots/modo-oscuro.png" alt="Editor en modo oscuro con el CV sobre fondo blanco" width="420" /></a><br /><sub>Modo oscuro: cambia el editor, no el CV</sub> |
-| <a href="docs/screenshots/movil.png"><img src="docs/screenshots/movil.png" alt="Formulario de datos personales en pantalla de móvil" width="200" /></a><br /><sub>En el móvil el editor va arriba y la vista previa debajo</sub> |  |
+<table>
+  <tr>
+    <td align="center" valign="top" width="100%"><a href="docs/screenshots/educacion-habilidades.png"><img src="docs/screenshots/educacion-habilidades.png" width="100%" alt="Pestaña Educación y Más con una titulación y cuatro habilidades junto al CV clásico" /></a><br /><sub>Educación y habilidades, con la plantilla Clásico</sub></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="50%"><a href="docs/screenshots/elegir-plantilla.png"><img src="docs/screenshots/elegir-plantilla.png" width="100%" alt="Ventana Configuración Avanzada con las plantillas Clásico y Moderno" /></a><br /><sub>Selector de plantilla y exportación a JSON</sub></td>
+    <td align="center" valign="top" width="50%"><a href="docs/screenshots/plantilla-moderna.png"><img src="docs/screenshots/plantilla-moderna.png" width="100%" alt="Pestaña Diseño y CV con barra lateral azul" /></a><br /><sub>Plantilla Moderno y pestaña Diseño</sub></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="74%"><a href="docs/screenshots/modo-oscuro.png"><img src="docs/screenshots/modo-oscuro.png" width="100%" alt="Editor en modo oscuro con el CV sobre fondo blanco" /></a><br /><sub>Modo oscuro: cambia el editor, no el CV</sub></td>
+    <td align="center" valign="top" width="26%"><a href="docs/screenshots/movil.png"><img src="docs/screenshots/movil.png" width="100%" alt="Formulario de datos personales en pantalla de móvil" /></a><br /><sub>En el móvil el editor va arriba y la vista previa debajo</sub></td>
+  </tr>
+</table>
 
 ## ✨ Características
 
@@ -117,6 +132,11 @@ npm test
 
 **18 tests** en 2 archivos (verificado): 7 del hook `useCVData` (valores por defecto, actualización, JSON inválido, migración de datos incompletos, persistencia con debounce) y 11 de `utils/skills`. El CI ejecuta lint, tests y build en cada push y pull request a `main`. No hay pruebas de los componentes de interfaz ni de la exportación a PDF.
 
+## 🔒 Seguridad
+
+- Los datos del currículum se guardan solo en tu navegador (`localStorage`, clave `cvData`). La app no tiene servidor ni cuentas y no los envía a ningún sitio.
+- Si usas un equipo compartido, borra los datos del sitio al terminar: cualquiera que abra la app en ese navegador puede verlos.
+
 ## 🚧 Lo que todavía no existe
 
 - La plantilla elegida (Clásico o Moderno) no se guarda: al recargar vuelve a Clásico.
@@ -125,6 +145,10 @@ npm test
 - Un solo CV por navegador: no hay múltiples perfiles.
 - `npm run lint` avisa de una importación sin usar (`CheckCircle` en `EditorForm.jsx`), y el build advierte de un bundle mayor a 500 kB.
 - El paquete se llama `temp_app` en `package.json` y hay dependencias sin uso.
+
+## 🤝 Contribuir
+
+¡Las contribuciones son bienvenidas! Para errores o ideas, abre un [issue](../../issues/new). Para cambios de código, haz un fork, crea una rama y envía un pull request explicando qué cambia y cómo lo probaste.
 
 ## 📄 Licencia
 
