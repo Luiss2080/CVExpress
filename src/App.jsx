@@ -8,7 +8,7 @@ import { Settings, Download, Moon, Sun, LayoutTemplate } from 'lucide-react';
 import html2pdf from 'html2pdf.js';
 
 function App() {
-  const { data, updatePersonalInfo, setFullData } = useCVData();
+  const { data, updatePersonalInfo, updateSettings, setFullData } = useCVData();
   const [theme, setTheme] = useState('light');
   const [isSettingsOpen, setSettingsOpen] = useState(false);
   const [layout, setLayout] = useState('classic');
@@ -77,6 +77,7 @@ function App() {
         <EditorForm 
           data={data} 
           updatePersonalInfo={updatePersonalInfo} 
+          updateSettings={updateSettings}
           setFullData={setFullData}
         />
         
