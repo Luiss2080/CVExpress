@@ -28,6 +28,16 @@
 
 <sub>Captura con datos ficticios ("Ana Ejemplo").</sub>
 
+### 📱 Más capturas
+
+Todos los datos son ficticios. Pulsa una imagen para verla en grande.
+
+| | |
+|:---:|:---:|
+| <a href="docs/screenshots/educacion-habilidades.png"><img src="docs/screenshots/educacion-habilidades.png" alt="Pestaña Educación y Más con una titulación y cuatro habilidades junto al CV clásico" width="420" /></a><br /><sub>Educación y habilidades, con la plantilla Clásico</sub> | <a href="docs/screenshots/elegir-plantilla.png"><img src="docs/screenshots/elegir-plantilla.png" alt="Ventana Configuración Avanzada con las plantillas Clásico y Moderno" width="420" /></a><br /><sub>Selector de plantilla y exportación a JSON</sub> |
+| <a href="docs/screenshots/plantilla-moderna.png"><img src="docs/screenshots/plantilla-moderna.png" alt="Pestaña Diseño y CV con barra lateral azul" width="420" /></a><br /><sub>Plantilla Moderno y pestaña Diseño</sub> | <a href="docs/screenshots/modo-oscuro.png"><img src="docs/screenshots/modo-oscuro.png" alt="Editor en modo oscuro con el CV sobre fondo blanco" width="420" /></a><br /><sub>Modo oscuro: cambia el editor, no el CV</sub> |
+| <a href="docs/screenshots/movil.png"><img src="docs/screenshots/movil.png" alt="Formulario de datos personales en pantalla de móvil" width="200" /></a><br /><sub>En el móvil el editor va arriba y la vista previa debajo</sub> |  |
+
 ## ✨ Características
 
 | Característica | Detalle (verificado en `src/`) |
@@ -36,7 +46,7 @@
 | Vista previa en vivo | El CV se actualiza al escribir (`CVPreview.jsx`). |
 | Dos plantillas | Clásico (`LayoutClassic.jsx`) y Moderno con barra lateral (`LayoutModern.jsx`), desde el modal de configuración. |
 | Reordenar | Experiencia y educación se reordenan arrastrando (Framer Motion) o con los botones subir/bajar de cada tarjeta. |
-| Diseño | Color de acento y tipografía (sans-serif, serif o monospace). |
+| Diseño | La pestaña muestra color de acento y tipografía (sans-serif, serif o monospace) y el CV los aplica al momento. |
 | Modo oscuro | Solo para la interfaz del editor; el CV siempre va sobre fondo blanco. |
 | Autoguardado | En `localStorage` (clave `cvData`) 500 ms después de cada cambio; con datos corruptos o incompletos usa valores por defecto. |
 | Exportar | PDF A4 con `html2pdf.js` y respaldo `cv_data.json`. |
@@ -109,6 +119,7 @@ npm test
 
 ## 🚧 Lo que todavía no existe
 
+- La plantilla elegida (Clásico o Moderno) no se guarda: al recargar vuelve a Clásico.
 - Importar de vuelta un `cv_data.json` (hoy solo se exporta).
 - Pruebas E2E o de la generación del PDF.
 - Un solo CV por navegador: no hay múltiples perfiles.
